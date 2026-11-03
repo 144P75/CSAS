@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# node
+node_modules/
+dist/
+
+# os / editor
+Thumbs.db
+.vscode/
+
+# data (มคอ.2 และผล OCR)
+data/
